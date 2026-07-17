@@ -1,5 +1,11 @@
 # 📊 PriceOracle - Система мониторинга и прогнозирования цен
 
+## 📸 Скриншоты
+
+![Dashboard Screenshot](screenshot.png)
+
+*Интерактивный дашборд с аналитикой и прогнозированием цен*
+
 ![Python](https://img.shields.io/badge/Python-3.8-blue)
 ![Flask](https://img.shields.io/badge/Flask-2.3-green)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13-blue)
