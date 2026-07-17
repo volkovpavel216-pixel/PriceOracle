@@ -1,4 +1,4 @@
-# Python
+п»ї# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -29,15 +29,21 @@ wheels/
 *.swp
 *.swo
 
-# Данные и логи
+# пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ
 data/*.csv
 data/*.json
 logs/*.log
 
-# Переменные окружения
+# пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
 .env
 .env.local
 
-# ОС
+# пїЅпїЅ
 Thumbs.db
-.DS_Store 
+.DS_Store
+
+# Р‘Р°Р·Р° РґР°РЅРЅС‹С… SQLite
+data/*.db
+data/*.db-journal
+
+

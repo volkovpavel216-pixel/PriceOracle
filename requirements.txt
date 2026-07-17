@@ -1,28 +1,28 @@
-# Парсинг
+# Core
 requests==2.31.0
 beautifulsoup4==4.12.2
 lxml==4.9.3
-selenium==4.15.2
 
-# База данных
+# Database
 sqlalchemy==2.0.23
 psycopg2-binary==2.9.9
 
-# Аналитика
+# Analytics & ML
 pandas==2.0.3
 numpy==1.24.4
+scikit-learn==1.3.2
 
-# Визуализация
+# Visualization
 matplotlib==3.7.3
 plotly==5.18.0
 
-# Telegram-бот
-aiogram==2.25.2
+# Web
+flask==2.3.3
 
-# Дашборд
-streamlit==1.28.2
-
-# Утилиты
+# Utilities
 python-dotenv==1.0.0
 loguru==0.7.2
-apscheduler==3.10.4 
+apscheduler==3.10.4
+
+# Production
+gunicorn==21.2.0
